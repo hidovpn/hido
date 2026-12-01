@@ -6,13 +6,13 @@
 
 <h3>Kết nối an toàn tới nhà cung cấp dịch vụ của bạn</h3>
 
-<p><strong>Đăng nhập bằng mã nhà cung cấp, chạm một lần là kết nối. Chạy nhân mihomo — trên Android, macOS và Windows.</strong></p>
+<p><strong>Đăng nhập bằng mã nhà cung cấp, chạm một lần là kết nối. Chạy nhân mihomo — trên iPhone, iPad, Android, macOS, Windows và Linux.</strong></p>
 
 <p><a href="README.md">English</a> · <strong>Tiếng Việt</strong></p>
 
 <p>
   <a href="https://github.com/hidovpn/hido/releases/latest"><img alt="Bản mới nhất" src="https://img.shields.io/github/v/release/hidovpn/hido?style=flat-square&label=release&color=2563eb" /></a>
-  <img alt="Nền tảng" src="https://img.shields.io/badge/platforms-Android%20%7C%20macOS%20%7C%20Windows-6366f1?style=flat-square" />
+  <img alt="Nền tảng" src="https://img.shields.io/badge/platforms-iOS%20%7C%20Android%20%7C%20macOS%20%7C%20Windows%20%7C%20Linux-6366f1?style=flat-square" />
   <img alt="Nhân" src="https://img.shields.io/badge/core-mihomo-0ea5e9?style=flat-square" />
   <img alt="Giấy phép" src="https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square" />
 </p>
@@ -23,7 +23,12 @@
   <a href="https://github.com/hidovpn/hido/issues"><img alt="Báo lỗi" src="https://img.shields.io/badge/B%C3%A1o_l%E1%BB%97i-Issue_Tracker-414141?style=flat-square&logo=github&logoColor=white" /></a>
 </p>
 
-<sub>Android · macOS · Windows — một ứng dụng, mọi thiết bị.</sub>
+<p>
+  <a href="https://apps.apple.com/app/id6832166328"><img alt="App Store" src="https://img.shields.io/badge/App_Store-iPhone_%26_iPad-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.hido.vpn"><img alt="Google Play" src="https://img.shields.io/badge/Google_Play-Android-34A853?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
+</p>
+
+<sub>iPhone · iPad · Android · macOS · Windows · Linux — một ứng dụng, mọi thiết bị.</sub>
 
 </div>
 
@@ -40,6 +45,8 @@
 
 ## Tải về
 
+> **Dùng iPhone hoặc iPad?** Tải Hido trên **[App Store](https://apps.apple.com/app/id6832166328)** (iOS 15 trở lên).
+>
 > **Dùng Android?** Cách dễ nhất là cài từ **[Google Play](https://play.google.com/store/apps/details?id=com.hido.vpn)** — app tự cập nhật, không phải tải lại file. Muốn bản APK trực tiếp thì lấy ở bảng dưới.
 
 Mọi file đặt tên **`Hido-<phiên bản>-<nền tảng>-<kiến trúc>.<đuôi>`**. Link dưới đây là bản ổn định hiện tại, **v2.0.11**:
@@ -102,7 +109,8 @@ Mọi file đặt tên **`Hido-<phiên bản>-<nền tảng>-<kiến trúc>.<đu
 | Android | ✅ | Android 7.0 | [Google Play](https://play.google.com/store/apps/details?id=com.hido.vpn) · APK trực tiếp (Releases) |
 | macOS | ✅ | macOS 12 Monterey, Apple Silicon | DMG trực tiếp (Releases) |
 | Windows | ✅ | Windows 10 / 11 (x64) | Bộ cài EXE hoặc ZIP (Releases) |
-| iOS / iPadOS | 🔜 | — | Sắp có trên App Store |
+| iOS / iPadOS | ✅ | iOS 15 | [App Store](https://apps.apple.com/app/id6832166328) |
+| Linux | 🧪 | glibc 2.39 (Ubuntu 24.04+, Fedora 40+), x64 / arm64 | DEB, RPM hoặc AppImage (Releases) · thử nghiệm |
 
 ---
 

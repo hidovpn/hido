@@ -6,13 +6,13 @@
 
 <h3>Connect securely to your service provider</h3>
 
-<p><strong>Sign in with your provider's code, tap once to connect. Powered by mihomo — on Android, macOS and Windows.</strong></p>
+<p><strong>Sign in with your provider's code, tap once to connect. Powered by mihomo — on iPhone, iPad, Android, macOS, Windows and Linux.</strong></p>
 
 <p><strong>English</strong> · <a href="README.vi.md">Tiếng Việt</a></p>
 
 <p>
   <a href="https://github.com/hidovpn/hido/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/hidovpn/hido?style=flat-square&label=release&color=2563eb" /></a>
-  <img alt="Platforms" src="https://img.shields.io/badge/platforms-Android%20%7C%20macOS%20%7C%20Windows-6366f1?style=flat-square" />
+  <img alt="Platforms" src="https://img.shields.io/badge/platforms-iOS%20%7C%20Android%20%7C%20macOS%20%7C%20Windows%20%7C%20Linux-6366f1?style=flat-square" />
   <img alt="Core" src="https://img.shields.io/badge/core-mihomo-0ea5e9?style=flat-square" />
   <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square" />
 </p>
@@ -23,7 +23,12 @@
   <a href="https://github.com/hidovpn/hido/issues"><img alt="Issues" src="https://img.shields.io/badge/Support-Issue_Tracker-414141?style=flat-square&logo=github&logoColor=white" /></a>
 </p>
 
-<sub>Android · macOS · Windows — one app, every device.</sub>
+<p>
+  <a href="https://apps.apple.com/app/id6832166328"><img alt="App Store" src="https://img.shields.io/badge/App_Store-iPhone_%26_iPad-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.hido.vpn"><img alt="Google Play" src="https://img.shields.io/badge/Google_Play-Android-34A853?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
+</p>
+
+<sub>iPhone · iPad · Android · macOS · Windows · Linux — one app, every device.</sub>
 
 </div>
 
@@ -40,6 +45,8 @@
 
 ## Downloads
 
+> **On iPhone or iPad?** Get Hido from the **[App Store](https://apps.apple.com/app/id6832166328)** (iOS 15 or later).
+>
 > **On Android?** The easiest way is **[Google Play](https://play.google.com/store/apps/details?id=com.hido.vpn)** — it updates itself, so there is no file to fetch again. For a direct APK, use the table below.
 
 All files are named **`Hido-<version>-<platform>-<arch>.<ext>`**. The links below point to the current stable release, **v2.0.11**:
@@ -102,7 +109,8 @@ All files are named **`Hido-<version>-<platform>-<arch>.<ext>`**. The links belo
 | Android | ✅ | Android 7.0 | [Google Play](https://play.google.com/store/apps/details?id=com.hido.vpn) · direct APK (Releases) |
 | macOS | ✅ | macOS 12 Monterey, Apple Silicon | Direct DMG (Releases) |
 | Windows | ✅ | Windows 10 / 11 (x64) | EXE installer or portable ZIP (Releases) |
-| iOS / iPadOS | 🔜 | — | App Store coming soon |
+| iOS / iPadOS | ✅ | iOS 15 | [App Store](https://apps.apple.com/app/id6832166328) |
+| Linux | 🧪 | glibc 2.39 (Ubuntu 24.04+, Fedora 40+), x64 / arm64 | DEB, RPM or AppImage (Releases) · experimental |
 
 ---
 
