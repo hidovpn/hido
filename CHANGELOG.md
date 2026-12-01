@@ -2,6 +2,19 @@
 
 Định dạng theo [Keep a Changelog](https://keepachangelog.com/vi/1.1.0/), đánh số theo [SemVer](https://semver.org/lang/vi/).
 
+## [2.0.11] - 2026-12-02
+### Mới / New
+- Chọn cách đo độ trễ: qua proxy (mặc định), TCP hoặc ICMP tới máy chủ — Cài đặt → Nâng cao. Windows chỉ có proxy và TCP (choose how delay is measured: proxy, TCP or ICMP).
+- Mục Hỗ trợ hiện Telegram/Zalo của nhà cung cấp; hộp "Liên kết ngoài" không còn in địa chỉ trang web.
+- Đăng nhập được tài khoản có email không theo dạng thông thường (ví dụ `ten@nhacungcap`).
+
+### Sửa lỗi / Fixes
+- Phiên đăng nhập nhà cung cấp hết hạn không còn xoá danh sách máy chủ; chỉ cần đăng nhập lại. Lỗi mạng hay lỗi tạm thời của nhà cung cấp không làm đăng xuất (an expired sign-in no longer removes your servers).
+- Thiết bị bị đăng xuất vì tài khoản đã đủ số thiết bị: app nói rõ lý do và dọn trọn, không để dở dang.
+- Lõi: cấu hình có luật theo nhà mạng (IP-ASN) không còn bị từ chối cả khi chưa có dữ liệu; file dữ liệu hỏng không làm lõi dừng; tải dữ liệu định tuyến đi thẳng, không qua VPN.
+- Lõi dùng ít bộ nhớ hơn hẳn với cấu hình có GEOSITE (ví dụ 44 → 12 MB với bộ lọc GFW).
+- Gói cài nhẹ hơn: dữ liệu nhà mạng (ASN) không còn đóng sẵn, chỉ tải khi cấu hình cần.
+
 ## [2.0.10] - 2026-11-28
 ### Mới / New
 - Lõi kết nối cập nhật theo mihomo của FlClash 0.9.5 (core updated to the FlClash 0.9.5 mihomo).
@@ -71,6 +84,7 @@
 - Chế độ System Proxy và TUN, tự chọn máy chủ nhanh nhất.
 - Tự cập nhật trong app (Android, Windows bản cài) có kiểm tra SHA-256.
 
+[2.0.11]: https://github.com/hidovpn/hido/releases/tag/v2.0.11
 [2.0.10]: https://github.com/hidovpn/hido/releases/tag/v2.0.10
 [2.0.9]: https://github.com/hidovpn/hido/releases/tag/v2.0.9
 [2.0.8]: https://github.com/hidovpn/hido/releases/tag/v2.0.8
