@@ -8,7 +8,6 @@
 
 <p><strong>Sign in with your provider's code, tap once to connect. Powered by mihomo — on iPhone, iPad, Android, macOS, Windows and Linux.</strong></p>
 
-<p><strong>English</strong> · <a href="README.vi.md">Tiếng Việt</a></p>
 
 <p>
   <a href="https://github.com/hidovpn/hido/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/hidovpn/hido?style=flat-square&label=release&color=2563eb" /></a>
@@ -88,7 +87,7 @@ All files are named **`Hido-<version>-<platform>-<arch>.<ext>`**. The links belo
 - **System Proxy mode** — routes apps that follow the system proxy.
 - **TUN mode** — captures all device traffic through a virtual network interface.
 - **Auto server** — picks the fastest server for you, or choose one by hand.
-- **Multilingual** — English, Tiếng Việt, 中文, Русский, हिन्दी.
+- **Multilingual** — English, Vietnamese, Chinese, Russian, Hindi.
 
 ---
 

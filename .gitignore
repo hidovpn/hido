@@ -1,4 +1,4 @@
-# File cài đặt chỉ up lên GitHub Releases, không commit vào repo
+# Installers go to GitHub Releases only, never into the repo
 *.apk
 *.aab
 *.dmg
