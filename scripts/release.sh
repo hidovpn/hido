@@ -9,6 +9,7 @@
 #   android/Hido-<v>-android-{arm64-v8a,armeabi-v7a,x86_64}.apk   (scripts/build_android_release.sh)
 #   macos/Hido-<v>-macos-arm64.dmg                                 (scripts/build_macos_release.sh)
 #   windows/Hido-<v>-windows-amd64-setup.exe, Hido-<v>-windows-amd64.zip
+#   linux/packages-<v without dots>/Hido-<v>-linux-{amd64,arm64}.{deb,rpm,AppImage}   (experimental)
 #
 # File names MUST keep this form and SHA256SUMS must exist: the in-app updater looks for
 # Hido-<v>-<suffix> in the latest hidovpn/hido release and checks its SHA-256 before installing.
@@ -36,6 +37,12 @@ FILES=(
   "windows/Hido-$VERSION-windows-amd64-setup.exe"
   "windows/Hido-$VERSION-windows-amd64.zip"
 )
+LINUX_DIR="linux/packages-${VERSION//./}"
+for arch in amd64 arm64; do
+  for ext in deb rpm AppImage; do
+    FILES+=("$LINUX_DIR/Hido-$VERSION-linux-$arch.$ext")
+  done
+done
 
 rm -rf "$OUT"; mkdir -p "$OUT"
 for f in "${FILES[@]}"; do
