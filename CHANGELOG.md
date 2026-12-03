@@ -2,6 +2,22 @@
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [SemVer](https://semver.org/).
 
+## [2.0.13] - 2026-12-03
+### New
+- Your provider account ID is shown on Home under the connect button and on the Account page, with a copy button (panels that report it, such as MosVPN).
+- Core updated with the latest mihomo fixes: DNS recovers after a network change, better sniffing, rules written in capitals match, no crash on Hysteria v1 or on devices with a wrong clock.
+- Better battery life on iOS and Android: idle connections are checked less often and the core gives memory back when the VPN goes idle.
+- Linux (experimental): you are told when a package upgrade has replaced the running app.
+
+### Fixed
+- Hysteria2 and TUIC connections to servers that were only tested are closed after 30 seconds without traffic: less memory and battery (iOS: peak 44 → 33 MB).
+- Changing the proxy mode closes open connections, so they follow the new mode right away.
+- iOS: the tunnel resets once per real network change (Wi‑Fi ↔ mobile data), not on every small change.
+- ICMP delay: servers on IPv6 can be measured, and a device that cannot ping a server falls back to TCP instead of marking it broken.
+- Disconnecting and connecting again reopens every local port the app needs.
+- Windows: "Remove user data" on uninstall now removes the app's real data folder.
+- macOS: the menu bar stops updating while the screen is off, saving CPU.
+
 ## [2.0.11] - 2026-12-02
 ### New
 - Choose how a server's delay is measured: through the proxy (default), TCP or ICMP to the server — Settings → Advanced. Windows offers proxy and TCP.
