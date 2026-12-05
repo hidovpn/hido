@@ -2,6 +2,22 @@
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [SemVer](https://semver.org/).
 
+## [2.0.14] - 2026-12-05
+### New
+- Servers with several entry addresses (MosVPN) are shown as one server. If the address in use goes down, Hido switches to the next one by itself: within seconds when it is unreachable, within a minute when it stops answering.
+- Providers can limit how many accounts or devices use their code. Signing in with a full code is refused with a clear message; people already signed in keep working.
+- After you sign in, Hido tells you when your account has reached its device limit. A device the provider signed out to make room is told how long to wait before signing in again.
+- Updated routing data (2026-12-05): many more Russian sites are recognised by region rules (78 → 1,185 domains).
+- Windows: the installer also runs on Windows on ARM (system proxy only; TUN mode is not available there yet).
+- Core: TUIC applies ECH options.
+
+### Fixed
+- IPv6 traffic no longer leaks outside the VPN when the IPv6 option is off (iOS, macOS, Windows, Linux).
+- All traffic mode no longer starts on DIRECT for a profile where no server was picked; it uses the profile's server list.
+- Android: "Let apps opt out of the VPN" is now off by default and is turned off once on update, so apps cannot route around the tunnel. You can turn it back on under Settings → Advanced.
+- Dialogs with a text field stay usable on a phone in landscape with the keyboard open.
+- Home shows your account number once, under the connect button.
+
 ## [2.0.13] - 2026-12-03
 ### New
 - Your provider account ID is shown on Home under the connect button and on the Account page, with a copy button (panels that report it, such as MosVPN).
