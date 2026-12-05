@@ -18,6 +18,7 @@
 
 <p>
   <a href="https://hido.vn"><img alt="Website" src="https://img.shields.io/badge/Website-hido.vn-2563eb?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://t.me/hidovpn"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-@hidovpn-26a5e4?style=flat-square&logo=telegram&logoColor=white" /></a>
   <a href="https://hido.vn/support/"><img alt="Support" src="https://img.shields.io/badge/Support-hido.vn%2Fsupport-22c55e?style=flat-square" /></a>
   <a href="https://github.com/hidovpn/hido/issues"><img alt="Issues" src="https://img.shields.io/badge/Support-Issue_Tracker-414141?style=flat-square&logo=github&logoColor=white" /></a>
 </p>
@@ -148,6 +149,7 @@ Compare the result with the matching line in `SHA256SUMS`.
 ## Community & Support
 
 - **Website:** [hido.vn](https://hido.vn) · [Providers](https://hido.vn/providers/) · [Support](https://hido.vn/support/)
+- **Telegram channel:** [@hidovpn](https://t.me/hidovpn) for news and release announcements.
 - **Account, plan or payment questions:** contact your service provider.
 - **Bug reports & feature requests:** open an issue on this repository's [issue tracker](https://github.com/hidovpn/hido/issues/new/choose).
 
@@ -173,7 +175,7 @@ Hido is provided **"as is," without warranty of any kind**. Hido is a client app
 
 **Hido — Connect securely to your service provider**
 
-[Website](https://hido.vn) · [Support](https://hido.vn/support/) · [Privacy](https://hido.vn/privacy/) · [Terms](https://hido.vn/terms/) · [Releases](https://github.com/hidovpn/hido/releases) · [Changelog](CHANGELOG.md) · [Issues](https://github.com/hidovpn/hido/issues)
+[Website](https://hido.vn) · [Telegram](https://t.me/hidovpn) · [Support](https://hido.vn/support/) · [Privacy](https://hido.vn/privacy/) · [Terms](https://hido.vn/terms/) · [Releases](https://github.com/hidovpn/hido/releases) · [Changelog](CHANGELOG.md) · [Issues](https://github.com/hidovpn/hido/issues)
 
 <sub>© 2026 MosVPN · Hido</sub>
 
