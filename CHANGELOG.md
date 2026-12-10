@@ -2,6 +2,25 @@
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [SemVer](https://semver.org/).
 
+## [2.0.15] - 2026-12-10
+### New
+- Quick connect reads a provider's sealed link or QR code (`hido://connect?s=…`): it sets up your plan and connects, and the subscription token cannot be read out of it. Older links still work; a link from a newer format asks you to update Hido.
+- Quick connect picks a server within seconds instead of waiting for every server to be tested.
+- Search and sort servers in the list, with a button to pick the fastest.
+- A button to update your configuration, right beside Test latency.
+- macOS: Hido updates itself, and checks the update's signature before installing it.
+
+### Improved
+- Servers with several addresses (MosVPN): a dead address is dropped sooner, and Hido goes back to the address ahead as soon as it answers again, so less traffic stays on backup routes.
+- Lighter on the battery: less background work while idle.
+- Smoother motion, and clearer notices on the Home screen.
+
+### Fixed
+- An expired plan now says so, instead of saying there are no servers.
+- Hotspot sharing, and setup links read from a QR code.
+- Core: oversized WebSocket control frames are refused; Auto keeps testing after a provider refresh; the DNS fallback gets its own timeout.
+- Linux: the privileged Helper runs on fewer threads.
+
 ## [2.0.14] - 2026-12-05
 ### New
 - Servers with several entry addresses (MosVPN) are shown as one server. If the address in use goes down, Hido switches to the next one by itself: within seconds when it is unreachable, within a minute when it stops answering.
