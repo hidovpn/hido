@@ -2,6 +2,23 @@
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [SemVer](https://semver.org/).
 
+## [2.0.16] - 2026-12-12
+### New
+- Sign-up captcha inside the app: when your provider's panel asks for a captcha (Google reCAPTCHA or Cloudflare Turnstile), it opens in Hido instead of sending you to the website (iOS, Android, macOS).
+- Location (Smart mode) now offers Russia and China only. The first suggestion follows your phone's region: China in China, Russia everywhere else. A country an older version stored that is no longer offered moves to Russia.
+
+### Improved
+- Windows: Hido always installs into Program Files, and the TUN helper service only runs from there. Updating an install from another folder puts Hido into Program Files, a stray helper service pointing elsewhere is removed, and the app tells you when it is not in Program Files.
+- Desktop: auto-connect at launch waits up to 10 seconds for the network.
+- Desktop: a core that does not stop when asked is closed for good.
+- Core: IPv6 routes in TUN mode (sing-tun 0.4.30); Hysteria2 IPv6 links with port hopping are kept; ECH on WebSocket keeps its own ALPN.
+
+### Fixed
+- Core: DIRECT UDP no longer loops back on itself when source ports collide.
+- Core: Auto no longer switches servers when a large delay wraps past the tolerance.
+- Core: a race when clearing the fake-IP cache, and DNS cache TTLs that could underflow.
+- Store builds: Support and Delete account no longer open the purchase page.
+
 ## [2.0.15] - 2026-12-10
 ### New
 - Quick connect reads a provider's sealed link or QR code (`hido://connect?s=…`): it sets up your plan and connects, and the subscription token cannot be read out of it. Older links still work; a link from a newer format asks you to update Hido.
