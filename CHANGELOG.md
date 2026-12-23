@@ -2,6 +2,26 @@
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [SemVer](https://semver.org/).
 
+## [2.0.17] - 2026-12-23
+### New
+- A redesigned look: one server list, cards that are easier to tell apart, clearer small text, and the plan's usage bar on the account card. Off, connecting and connected are now easy to tell from each other.
+- Lighter: the app does far less work while it sits connected, and when you switch tabs or search servers.
+
+### Improved
+- After switching between Wi-Fi, cable and mobile data, or waking the device, Hysteria2, TUIC, AnyTLS, WireGuard, gRPC and XHTTP servers reconnect much sooner instead of hanging.
+- More servers from providers connect: Hysteria2, TUIC and AnyTLS links keep every setting they carry, and their certificates are checked unless the provider turned that off.
+- One bad server no longer takes down the whole list: only that server is blocked.
+- Desktop: Hido tells you when TUN could not be created, or when another app holds the proxy port, instead of showing a connection that carries nothing.
+- Windows and Linux: your own proxy settings are put back when Hido stops.
+
+### Fixed
+- Privacy: when a provider's server list held a bad entry or had not loaded yet, traffic could leave outside the VPN. It is now blocked until a server is ready.
+- iOS: the VPN could stay off after a VPN setting was changed, or when it was turned off and on right away.
+- Android: Hido follows the network the system really uses, and settings changed while the VPN is starting are applied.
+- macOS: TUN, IPv6 and mode switches made while a configuration was being applied are kept.
+- Linux: TUN comes back after a changed setting and works where new interfaces refuse IPv6.
+- A provider's notice, such as the traffic left, is no longer shown or picked as your server.
+
 ## [2.0.16] - 2026-12-12
 ### New
 - Sign-up captcha inside the app: when your provider's panel asks for a captcha (Google reCAPTCHA or Cloudflare Turnstile), it opens in Hido instead of sending you to the website (iOS, Android, macOS).
