@@ -2,6 +2,19 @@
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [SemVer](https://semver.org/).
 
+## [2.0.18] - 2026-12-25
+### Fixed
+- Delay tests now go through the proxy by default, so the number shown means the server really works. Before, TUIC and Hysteria2 servers were only pinged: a dead server could show a good number, and a working server that ignores pings showed as failed.
+- "Fastest" and Quick connect always choose by a test through the proxy, so they no longer land on a server that carries nothing.
+- Testing a long list no longer keeps a connection open to every TUIC and Hysteria2 server for half a minute. On an iPhone, where a VPN gets little memory, that matters most.
+
+### Improved
+- Logs say why a delay test failed: the name lookup, the handshake or the server. Server addresses and passwords are never written.
+- iOS: exported logs also show when the VPN started and stopped, why it stopped, and its memory use.
+
+### Changed
+- If you had picked TCP as the delay test, pick it again in Settings > Advanced: the old choice cannot be told apart from the old default. A choice of ICMP is kept.
+
 ## [2.0.17] - 2026-12-23
 ### New
 - A redesigned look: one server list, cards that are easier to tell apart, clearer small text, and the plan's usage bar on the account card. Off, connecting and connected are now easy to tell from each other.
