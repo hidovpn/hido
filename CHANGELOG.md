@@ -3,6 +3,22 @@
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [SemVer](https://semver.org/).
 
 ## [2.0.19] - 2026-12-27
+> **Updated files.** The files of 2.0.19 were replaced with a second build that has the fixes below. The version number is the same, so Hido will not offer it to you: if you installed 2.0.19 before, download it again and install it over the one you have. Your subscriptions and settings stay.
+
+### Second build
+- Servers reached by name connect with more DNS settings that providers write, among them DNS rules that depend on rule sets, and a DNS server that answers with nothing no longer hides the one that knows the address.
+- The VPN keeps your latest mode, IPv6 and log level when the system restarts it without opening the app.
+- Opening Hido while connected no longer turns the VPN off when the saved configuration fails to load.
+- iPhone: the VPN uses much less memory when many connections open and close.
+- Android: the VPN comes back after Hido itself is updated.
+- Windows: after an install or update Hido opens as you, not as administrator.
+- Linux: starting again after Hido was killed in TUN mode clears the network rules it left.
+- Computers: Hido says when the system itself holds the proxy port, instead of blaming another app.
+- Logs: the level you choose now decides what is recorded, and the sites you visit stay out of problem reports.
+- Servers: a list still being downloaded says so, and searching in two columns leaves no gaps.
+- iPad: the Back button and titles stay clear of the window buttons, and the share sheet opens where it should.
+- Screen readers read every button that is only an icon.
+
 ### New
 - A new, simpler look on every platform: plain rows, one button that turns the VPN on or off, and the server in use on Home. The app follows your device's light or dark appearance.
 - One plain server list: Automatic (fastest) on top, then the servers of your subscription. Groups such as GLOBAL, DIRECT and REJECT are gone from it. A subscription with its own routing groups has them in Settings > Advanced > Routing groups.
