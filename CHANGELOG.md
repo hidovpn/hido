@@ -2,6 +2,42 @@
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [SemVer](https://semver.org/).
 
+## [2.0.19] - 2026-12-27
+### New
+- A new, simpler look on every platform: plain rows, one button that turns the VPN on or off, and the server in use on Home. The app follows your device's light or dark appearance.
+- One plain server list: Automatic (fastest) on top, then the servers of your subscription. Groups such as GLOBAL, DIRECT and REJECT are gone from it. A subscription with its own routing groups has them in Settings > Advanced > Routing groups.
+- Report a problem, in Logs: read the whole report first, then send, copy or export it. Hido sends nothing by itself.
+- Servers with an IPv4 address work on networks that only have IPv6.
+- More links are read: Shadowrocket links, SIP008 lists, WireGuard links, and lists that are not neatly written. Hido says how many servers were left out, and why.
+
+### Improved
+- A subscription that turns DNS on but names no DNS servers now uses Cloudflare and Google. Before, the core filled in Chinese ones by itself. Servers your provider wrote are kept.
+- Networks that block or fake name lookups: signing in, finding a provider's code, updating a subscription and connecting to servers all have another way to find the address.
+- After a change of network the next server is looked for at once.
+- A server that stops answering is left within seconds, and the next address of a server is tried after one second of silence.
+- Computers: the VPN comes back by itself if its engine stops, and connects even when another app holds the default port.
+- A damaged or empty saved subscription is downloaded again by itself, a slow network no longer cuts the download, and one larger than 32 MB is refused.
+- A subscription that is cut off or cannot be loaded no longer replaces the one that works.
+- Errors are told in plain words, with a short code for support, in your language.
+- Certificate errors ask you to check the date and time of the device.
+- Screen readers find the side menu on computers and TVs.
+
+### Privacy
+- Copied and exported logs hide server names, addresses, links and accounts, and the app no longer writes to the system's log.
+- Servers and rule links are stored encrypted, the ones you add yourself included.
+- iPhone: opening or exporting a config, a backup or a log no longer leaves a copy inside the app.
+
+### Fixed
+- iPhone: Hido says when the VPN cannot come up, and why, instead of showing it as on. Opening it in dark mode no longer flashes white.
+- Hido shows itself off when another VPN app is turned on.
+- Downloads and calls no longer drop when Wi-Fi adds an IPv6 address.
+- Android: the VPN comes back by itself after the system closes Hido, and a tap on the quick tile is no longer lost while Hido is opening.
+- macOS: your own proxy settings come back after you disconnect, DNS stays right after a network change, names no longer go to AliDNS if Hido stops unexpectedly in TUN mode, and Hido tells you when macOS refuses the system proxy.
+- Changing the proxy port to the next number no longer stops the proxy.
+- iPhone: testing the delay of a long list of AnyTLS servers no longer leaves a connection open to each of them, which took much of the little memory a VPN gets there.
+- Quick connect loads a new subscription once instead of twice.
+- Automatic updates of subscriptions go on after one of them fails.
+
 ## [2.0.18] - 2026-12-25
 ### Fixed
 - Delay tests now go through the proxy by default, so the number shown means the server really works. Before, TUIC and Hysteria2 servers were only pinged: a dead server could show a good number, and a working server that ignores pings showed as failed.
