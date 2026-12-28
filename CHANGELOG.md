@@ -2,8 +2,21 @@
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [SemVer](https://semver.org/).
 
-## [2.0.19] - 2026-12-27
-> **Updated files.** The files of 2.0.19 were replaced with a second build that has the fixes below. The version number is the same, so Hido will not offer it to you: if you installed 2.0.19 before, download it again and install it over the one you have. Your subscriptions and settings stay.
+## [2.0.19] - 2026-12-29
+> **Updated files.** The files of 2.0.19 were replaced on 29 December 2026 with a third build that has the fixes below. The version number is the same, so Hido will not offer it to you: if you installed 2.0.19 before, download it again and install it over the one you have. Your subscriptions and settings stay.
+
+### Third build
+- Signing in again after a sign-in has expired works, and takes you back to the same subscription instead of saying it is already added. The message that a sign-in has expired has a "Sign in again" button.
+- Opening a quick connect link for the account you already use no longer signs you out of it.
+- A provider that moved to another address is followed there. Your password and sign-in are never passed on to a different site.
+- A page from a provider's firewall is no longer taken for an expired sign-in, and when a provider refuses, its own words are shown.
+- Updating all subscriptions goes on when one of them fails, and automatic updates go on after the clock of the device was wrong for a while.
+- **Changed:** an `https://` proxy link now has its certificate checked. If your proxy uses a self-signed certificate, add `allowInsecure=1` to the link, or its fingerprint as `pcs=`.
+- Shared links keep more of a server's settings, and a server that a link cannot fully describe is not shared as a broken one.
+- Rule data (GeoIP, GeoSite, ASN) is checked before it replaces the file in use, so a broken download changes nothing, and replacing it while connected no longer risks stopping the VPN.
+- More of the notes that providers put among their servers in Vietnamese, such as the expiry date or contact lines, are no longer taken for servers.
+- Windows: when a network answers a name lookup with a false address, Hido drops that address as it does on the other systems.
+- The external controller, if you turned it on, always uses the latest address and password.
 
 ### Second build
 - Servers reached by name connect with more DNS settings that providers write, among them DNS rules that depend on rule sets, and a DNS server that answers with nothing no longer hides the one that knows the address.
